@@ -1,0 +1,11 @@
+id,name,dept,salary,hire_date
+1,Alice Chen,Engineering,72000,2019-03-15
+2,Bob Martinez,Sales,54000,2020-07-01
+3,Carol Nguyen,Engineering,81000,2018-11-20
+4,Dave Okafor,Marketing,48000,2021-02-10
+5,Eva Schmidt,Sales,61000,2019-09-30
+6,Frank Rossi,HR,52000,2022-01-05
+7,Grace Kim,Engineering,95000,2017-05-22
+8,Henry Patel,Finance,67000,2020-04-18
+9,Irene Novak,Marketing,,2023-06-12
+10,Jack Wong,Support,45000,2021-12-01
